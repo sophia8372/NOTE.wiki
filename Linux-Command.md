@@ -7,4 +7,7 @@ lsb_release -a
 cat /proc/version
 ```
 
-
+### 取得IP
+```shell
+ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
+```
