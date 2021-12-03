@@ -10,3 +10,55 @@ https://nodejs.org/en/
 ```linux
 npm install remotedebug-ios-webkit-adapter -g
 ```
+回傳
+```linux
+PS C:\WINDOWS\system32> npm install remotedebug-ios-webkit-adapter -g
+npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated har-validator@5.1.5: this library is no longer supported
+C:\Users\sophia8372\AppData\Roaming\npm\remotedebug_ios_webkit_adapter -> C:\Users\sophia8372\AppData\Roaming\npm\node_modules\remotedebug-ios-webkit-adapter\out\index.js
++ remotedebug-ios-webkit-adapter@0.4.2
+updated 1 package in 5.689s
+```
+
+5. 安裝 ios-webkit-debug-proxy
+ios-webkit-debug-proxy-1.8.8-win64-bin.zip
+https://github.com/google/ios-webkit-debug-proxy/releases
+
+6. 新增資料夾 \vs-libimobile\ios-webkit-debug-proxy-1.8-win64-bin
+到\npm\node_modules\remotedebug-ios-webkit-adapter\node_modules資料夾，新增\vs-libimobile\ios-webkit-debug-proxy-1.8-win64-bin
+C:\Users\sophia8372\AppData\Roaming\npm\node_modules\remotedebug-ios-webkit-adapter\node_modules\vs-libimobile\ios-webkit-debug-proxy-1.8-win64-bin
+
+7. 編輯檔案iosAdapter.js
+C:\Users\sophia8372\AppData\Roaming\npm\node_modules\remotedebug-ios-webkit-adapter\out\adapters\iosAdapter.js
+iosAdapter.js:123
+```js
+// const proxy = process.env.SCOOP ?
+//     path.resolve(__dirname, process.env.SCOOP + '/apps/ios-webkit-debug-proxy/current/ios_webkit_debug_proxy.exe') :
+//     path.resolve(__dirname, process.env.USERPROFILE + '/scoop/apps/ios-webkit-debug-proxy/current/ios_webkit_debug_proxy.exe');
+const proxy = path.resolve(__dirname, '../../node_modules/vs-libimobile/ios-webkit-debug-proxy-1.8-win64-bin/ios_webkit_debug_proxy.exe');
+```
+
+8. 管理員身分執行 Windows PowerShell
+```linux
+remotedebug_ios_webkit_adapter --port=9000
+```
+
+9. 允許 windows防火牆警告
+
+10. 執行成功顯示
+```linux
+remotedebug-ios-webkit-adapter is listening on port 9000
+```
+
+11. 打開Chrome
+- 網址輸入chrome://inspect/#devices
+- 按下Configure
+- 新增"localhost:9000"到列表中
+- Done
+
+12. 你的裝置允許信任這部電腦
+你的裝置上必須要先讓safari可以debug，可以在設定->Safari->進階->允許Javascript和網頁檢閱器
+
+13. 你的裝置上用safari打開須要檢測的網頁
+
+14. 要檢測哪個網站，在目標下方按下inspect
