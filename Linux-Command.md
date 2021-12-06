@@ -23,6 +23,12 @@ ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 find ./*/ilightbox/src/js -name "ilightbox.js"
 ```
 * 備份檔案
+> \\; 最後確保它會單獨處理每個文件，而不是一次傳遞所有文件。
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \;
+```
+* 取代檔案
+> cp -f [oringinal file] [new file]
+```shell
+find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp -f ./replace/ilightbox.js "{}" \;
 ```
