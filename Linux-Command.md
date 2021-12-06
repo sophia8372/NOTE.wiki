@@ -16,3 +16,13 @@ find /APP/readyscript/pc2-template/ -name "*.php"
 ```shell
 ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 ```
+
+### iLightbox
+* 尋找檔案
+```shell
+find ./*/ilightbox/src/js -name "ilightbox.js"
+```
+* 備份檔案
+```shell
+find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \;
+```
