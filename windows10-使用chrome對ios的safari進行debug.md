@@ -21,11 +21,14 @@ updated 1 package in 5.689s
 ```
 
 5. 安裝 ios-webkit-debug-proxy
+
 ios-webkit-debug-proxy-1.8.8-win64-bin.zip
 https://github.com/google/ios-webkit-debug-proxy/releases
 
 6. 新增資料夾 \vs-libimobile\ios-webkit-debug-proxy-1.8-win64-bin
+
 到\npm\node_modules\remotedebug-ios-webkit-adapter\node_modules資料夾，新增\vs-libimobile\ios-webkit-debug-proxy-1.8-win64-bin
+
 C:\Users\sophia8372\AppData\Roaming\npm\node_modules\remotedebug-ios-webkit-adapter\node_modules\vs-libimobile\ios-webkit-debug-proxy-1.8-win64-bin
 
 7. 編輯檔案iosAdapter.js
