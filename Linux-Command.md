@@ -7,6 +7,11 @@ lsb_release -a
 cat /proc/version
 ```
 
+### 尋找檔案
+```shell
+find /APP/readyscript/pc2-template/ -name "*.php"
+```
+
 ### 取得IP
 ```shell
 ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
