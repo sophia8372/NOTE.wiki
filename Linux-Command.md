@@ -32,3 +32,11 @@ find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \;
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp -f ./replace/ilightbox.js "{}" \;
 ```
+* 備份&取代檔案
+```shell
+find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \; -exec cp -f ./replace/ilightbox.js "{}" \;
+```
+* 尋找字串在哪個檔案
+```shell
+find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});' {} \;
+```
