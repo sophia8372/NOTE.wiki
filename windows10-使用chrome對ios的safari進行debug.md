@@ -37,6 +37,7 @@ C:\Users\sophia8372\AppData\Roaming\npm\node_modules\remotedebug-ios-webkit-adap
 
 8. 編輯檔案iosAdapter.js
 C:\Users\sophia8372\AppData\Roaming\npm\node_modules\remotedebug-ios-webkit-adapter\out\adapters\iosAdapter.js
+
 iosAdapter.js:123
 ```js
 // const proxy = process.env.SCOOP ?
