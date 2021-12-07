@@ -68,7 +68,6 @@ remotedebug-ios-webkit-adapter is listening on port 9000
 
 ### 15. 要檢測哪個網站，在目標下方按下inspect
 
-
 資料來源:
 https://q10242.pixnet.net/blog/post/214919547-%E5%9C%A8windows-10-%E4%B8%8A%E9%9D%A2%E4%BD%BF%E7%94%A8chrome-%E5%B0%8Dios%E7%9A%84-safari-%E9%80%B2%E8%A1%8C%E9%99%A4
 https://washamdev.com/debug-a-website-in-ios-safari-on-windows/
