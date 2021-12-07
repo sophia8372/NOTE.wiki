@@ -42,6 +42,13 @@ find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \; -exec c
 ```
 * 尋找字串在哪個檔案
 
+-n 行數
+
+-H 檔案名稱
+
+' 單引號使用規避''\\'
+
+
 jQuery(".jackbox[data-group]").iLightBox({innerToolbar:true});
 ```shell
 find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});' {} \;
@@ -49,4 +56,26 @@ find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery(".jackbox\[data-group\]").iLig
 jQuery("a[rel='"+value+"']").iLightBox({innerToolbar:true});
 ```shell
 find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery("a\[rel='\''"+value+"'\''\]").iLightBox({innerToolbar:true});' {} \;
+```
+jQuery(".jackbox[data-group]",tab).iLightBox({innerToolbar:true});
+```shell
+find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery(".jackbox\[data-group\]",tab).iLightBox({innerToolbar:true});' {} \;
+```
+jQuery("a[rel='"+value+"']",tab).iLightBox({innerToolbar:true});
+```shell
+find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery("a\[rel='\''"+value+"'\'']",tab).iLightBox({innerToolbar:true});' {} \;
+```
+-zoe 多行匹配
+
+.* 換行
+
+            $.iLightBox(data, {
+                innerToolbar: true,
+                overlay: {
+                    opacity: 0.85
+                }
+            });
+            e.preventDefault();
+```shell
+find ./*/ui/ -name "*.php" -exec grep -nH -zoe '$.iox(data, {.*innerToolbar: true,.*overlay: {.*opacity: 0.85.*}.*});.*e.preventDefault();' {} \;
 ```
