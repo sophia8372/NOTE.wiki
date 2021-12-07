@@ -18,6 +18,10 @@ ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 ```
 
 ### iLightbox
+* 切換路徑
+```shell
+cd /mnt/d/SOPHIA/work/'20211206 rtm-200~202'
+```
 * 尋找檔案
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js"
@@ -37,6 +41,12 @@ find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp -f ./replace/ilightbox.j
 find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \; -exec cp -f ./replace/ilightbox.js "{}" \;
 ```
 * 尋找字串在哪個檔案
+
+jQuery(".jackbox[data-group]").iLightBox({innerToolbar:true});
 ```shell
 find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});' {} \;
+```
+jQuery("a[rel='"+value+"']").iLightBox({innerToolbar:true});
+```shell
+find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery("a\[rel='\''"+value+"'\''\]").iLightBox({innerToolbar:true});' {} \;
 ```
