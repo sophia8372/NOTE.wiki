@@ -31,7 +31,11 @@ https://github.com/google/ios-webkit-debug-proxy/releases
 
 C:\Users\sophia8372\AppData\Roaming\npm\node_modules\remotedebug-ios-webkit-adapter\node_modules\vs-libimobile\ios-webkit-debug-proxy-1.8-win64-bin
 
-7. 編輯檔案iosAdapter.js
+7. 在 ios-webkit-debug-proxy-1.8-win64-bin 資料夾，放入第5步驟下載的壓縮檔
+
+解開ios-webkit-debug-proxy-1.8.8-win64-bin.zip 壓縮檔，放置 ios-webkit-debug-proxy-1.8-win64-bin 資料夾
+
+8. 編輯檔案iosAdapter.js
 C:\Users\sophia8372\AppData\Roaming\npm\node_modules\remotedebug-ios-webkit-adapter\out\adapters\iosAdapter.js
 iosAdapter.js:123
 ```js
@@ -41,30 +45,30 @@ iosAdapter.js:123
 const proxy = path.resolve(__dirname, '../../node_modules/vs-libimobile/ios-webkit-debug-proxy-1.8-win64-bin/ios_webkit_debug_proxy.exe');
 ```
 
-8. 管理員身分執行 Windows PowerShell
+9. 管理員身分執行 Windows PowerShell
 ```linux
 remotedebug_ios_webkit_adapter --port=9000
 ```
 
-9. 允許 windows防火牆警告
+10. 允許 windows防火牆警告
 
-10. 執行成功顯示
+11. 執行成功顯示
 ```linux
 remotedebug-ios-webkit-adapter is listening on port 9000
 ```
 
-11. 打開Chrome
+12. 打開Chrome
 - 網址輸入chrome://inspect/#devices
 - 按下Configure
 - 新增"localhost:9000"到列表中
 - Done
 
-12. 你的裝置允許信任這部電腦
+13. 你的裝置允許信任這部電腦
 你的裝置上必須要先讓safari可以debug，可以在設定->Safari->進階->允許Javascript和網頁檢閱器
 
-13. 你的裝置上用safari打開須要檢測的網頁
+14. 你的裝置上用safari打開須要檢測的網頁
 
-14. 要檢測哪個網站，在目標下方按下inspect
+15. 要檢測哪個網站，在目標下方按下inspect
 
 
 資料來源:
