@@ -79,3 +79,43 @@ find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery("a\[rel='\''"+value+"'\'']",ta
 ```shell
 find ./*/ui/ -name "*.php" -exec grep -nH -zoe '$.iox(data, {.*innerToolbar: true,.*overlay: {.*opacity: 0.85.*}.*});.*e.preventDefault();' {} \;
 ```
+
+* 大量取代
+```shell
+-exec
+    1.参数是一個一個傳遞的，傳遞一個參數執行一次rm
+    2.文件名有空格等特殊字符也能處理
+
+-xargs 
+    1.一次將參數傳给命令，可以使用-n控制参數個數
+    2.處理特殊文件名需要採用如下方式：
+    find . -name "*.txt" print0 |xargs -0 rm {}
+```
+資料來源: https://blog.csdn.net/hittata/article/details/8021006?spm=1001.2101.3001.6650.4&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-4.no_search_link&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-4.no_search_link
+
+-exec
+```shell
+find ./*/ui/ -name "cart-js.php" -exec sed -i 's/jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});/if($(window).width() > 980){\n        jQuery(".jackbox[data-group]").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n    }else{\n        jQuery(".jackbox[data-group]").iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n    }/g' {} +
+```
+
+-xargs
+```shell
+find ./*/ui/ -name "cart-js.php" | xargs sed -i 's/jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});/if($(window).width() > 980){\n        jQuery(".jackbox[data-group]").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n    }else{\n        jQuery(".jackbox[data-group]").iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n    }/g'
+```
+
+* 大量備份&取代
+```shell
+find ./*/ui/ -name "cart-js.php" -exec cp "{}" "{}.bak" \;
+```
+```shell
+find ./*/ui/ -name "cart-js.php" -exec sed -i 's/^[ \t]*jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});/if($(window).width() > 980){\n    jQuery(".jackbox[data-group]").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n}else{\n    jQuery(".jackbox[data-group]").iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n}/g' {} +
+```
+```shell
+find ./*/ui/ -name "cart-js.php" -exec sed -i 's/^[ \t]*jQuery("a\[rel='\''"+value+"'\''\]").iLightBox({innerToolbar:true});/if($(window).width() > 980){\n    jQuery("a[rel='"+value+"']").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n}else{\n    jQuery("a[rel='"+value+"']").iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n}/g' {} +
+```
+```shell
+find ./*/ui/ -name "cart-js.php" -exec sed -i 's/^[ \t]*jQuery(".jackbox\[data-group\]",tab).iLightBox({innerToolbar:true});/if($(window).width() > 980){\n    jQuery(".jackbox[data-group]",tab).iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n}else{\n    jQuery(".jackbox[data-group]",tab).iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n}/g' {} +
+```
+```shell
+find ./*/ui/ -name "cart-js.php" -exec sed -i 's/^[ \t]*jQuery("a\[rel='\''"+value+"'\'']",tab).iLightBox({innerToolbar:true});/if($(window).width() > 980){\n    jQuery("a[rel='"+value+"']",tab).iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n}else{\n    jQuery("a[rel='"+value+"']",tab).iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n}/g' {} +
+```
