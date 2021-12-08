@@ -77,7 +77,7 @@ find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery("a\[rel='\''"+value+"'\'']",ta
             });
             e.preventDefault();
 ```shell
-find ./*/ui/ -name "*.php" -exec grep -nH -zoe '$.iox(data, {.*innerToolbar: true,.*overlay: {.*opacity: 0.85.*}.*});.*e.preventDefault();' {} \;
+find ./*/ui/ -name "*.php" -exec grep -nH -zoe '$.iLightBox(data, {.*innerToolbar: true,.*overlay: {.*opacity: 0.85.*}.*});.*e.preventDefault();' {} \;
 ```
 
 * 大量取代
