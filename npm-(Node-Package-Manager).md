@@ -1,4 +1,4 @@
-### npm (全稱 Node Package Manager，即「node包管理器」) 是Node.js預設的、用JavaScript編寫的軟體套件管理系統。
+即 node包管理器是Node.js預設的、用JavaScript編寫的軟體套件管理系統。
 
 ### npm ci 與 npm install 差異
 
