@@ -18,11 +18,11 @@ ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 ```
 
 ### apt 與 apt-get 差異
-* Apt-get
+* apt-get
 
 `Advanced Package Tool，又名apt-get，是一款適用於Unix和Linux系統的應用程式管理器。`
 
-* Apt
+* apt
 
 `apt 開始流行，並以某種方式取代了 apt-get `
 
@@ -41,6 +41,7 @@ apt-get dist-upgrade  apt full-upgrade	在升級軟體包時自動處理依賴�
 apt-cache search      apt search	搜尋應用程式
 apt-cache show	      apt show  	顯示裝細節
 ```
+資料來源: https://iter01.com/585983.html
 
 ### iLightbox
 * 切換路徑
