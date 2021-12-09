@@ -17,6 +17,31 @@ find /APP/readyscript/pc2-template/ -name "*.php"
 ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 ```
 
+### apt 與 apt-get 差異
+* Apt-get
+
+`Advanced Package Tool，又名apt-get，是一款適用於Unix和Linux系統的應用程式管理器。`
+
+* Apt
+
+`apt 開始流行，並以某種方式取代了 apt-get `
+
+`apt update 命令不僅更新儲存庫索引，還告知儲存庫中是否可用軟體以及有多少新版本可用。`
+
+* 命令對比
+```
+apt-get	              apt	        功能
+apt-get	              apt	        安裝軟體包
+apt-get remove	      apt remove	刪除軟體包
+apt-get remove	      apt remove	更換所有包
+apt-get purge	      apt purge	        移除軟體包及配置檔案
+apt-get upgrade	      apt upgrade	更新所有軟體包（自動處理依賴項）
+apt-get autoremove    apt autoremove	自動刪除不需要的包
+apt-get dist-upgrade  apt full-upgrade	在升級軟體包時自動處理依賴關係
+apt-cache search      apt search	搜尋應用程式
+apt-cache show	      apt show  	顯示裝細節
+```
+
 ### iLightbox
 * 切換路徑
 ```shell
