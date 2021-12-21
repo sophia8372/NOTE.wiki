@@ -145,3 +145,39 @@ find ./*/ui/ -name "cart-js.php" -exec sed -i 's/^[ \t]*jQuery(".jackbox\[data-g
 ```shell
 find ./*/ui/ -name "cart-js.php" -exec sed -i 's/^[ \t]*jQuery("a\[rel='\''"+value+"'\'']",tab).iLightBox({innerToolbar:true});/if($(window).width() > 980){\n    jQuery("a[rel='"+value+"']",tab).iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n}else{\n    jQuery("a[rel='"+value+"']",tab).iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n}/g' {} +
 ```
+
+```php
+$reps = array();
+$reps['/jQuery\(".jackbox\[data-group\]"\).iLightBox\({innerToolbar:true}\);/'] = '
+if($(window).width() > 980){
+    jQuery(".jackbox[data-group]").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: \'fill\'});
+}else{
+    jQuery(".jackbox[data-group]").iLightBox({controls: { fullscreen: false }, fullViewPort: \'fill\'});
+}';
+$reps['/jQuery\("a\[rel=\'"\+value\+"\'\]"\).iLightBox\({innerToolbar:true}\);/'] = '
+if($(window).width() > 980){
+    jQuery("a[rel=\'"+value+"\']").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: \'fill\'});
+}else{
+    jQuery("a[rel=\'"+value+"\']").iLightBox({controls: { fullscreen: false }, fullViewPort: \'fill\'});
+}';
+$reps['/jQuery\(".jackbox\[data-group\]",tab\).iLightBox\({innerToolbar:true}\);/'] = '
+if($(window).width() > 980){
+    jQuery(".jackbox[data-group]",tab).iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: \'fill\'});
+}else{
+    jQuery(".jackbox[data-group]",tab).iLightBox({controls: { fullscreen: false }, fullViewPort: \'fill\'});
+}';
+$reps['/jQuery\("a\[rel=\'"\+value\+"\'\]",tab\).iLightBox\({innerToolbar:true}\);/'] = '
+if($(window).width() > 980){
+    jQuery("a[rel=\'"+value+"\']",tab).iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: \'fill\'});
+}else{
+    jQuery("a[rel=\'"+value+"\']",tab).iLightBox({controls: { fullscreen: false }, fullViewPort: \'fill\'});
+}';
+
+$reps['/\$.iLightBox\(data, {\s+innerToolbar: true,\s+overlay: {\s+opacity: 0.85\s+}\s+}\);\s+e.preventDefault\(\);/'] = '
+if($(window).width() > 980){
+    $.iLightBox(data, {innerToolbar: true, controls: { fullscreen: true }, fullViewPort: \'fill\'});
+}else{
+    $.iLightBox(data, {controls: { fullscreen: false }, fullViewPort: \'fill\'});
+}
+e.preventDefault();';
+```
