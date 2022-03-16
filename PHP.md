@@ -129,3 +129,38 @@ b. fruit: banana
 c. fruit: apple
 ```
 https://www.php.net/manual/en/function.array-walk.php
+
+### 使用PDO連資料庫遇到的query()、fatch()、fetchAll
+每使用一次 fetchAll() 或 fetch() 之前，一定要先 query() 。
+```php
+try
+{
+    // 連接資訊 
+    $pdo      = new PDO("mysql:host=localhost;dbname=ci_jsn", 'root', '');
+    $pdo->query("set names utf8");
+    $sql      = "select * from member limit 2";
+    
+    // 運行 SQL
+    $query    = $pdo->query($sql);
+    $datalist = $query->fetchAll();
+ 
+    //第一次輸出
+    foreach ($datalist as $datainfo)
+    {
+        echo $datainfo['id'] . "<br>";
+    }
+    
+    //第二次輸出
+    foreach ($datalist as $datainfo)
+    {
+        echo $datainfo['id'] . "<br>";
+    }
+ 
+}
+catch(Exception $e)
+{
+    // 發生錯誤會顯示
+    echo $e->getMessage();
+}
+```
+http://jsnwork.kiiuo.com/archives/921/php-%E4%BD%BF%E7%94%A8pdo%E9%80%A3%E8%B3%87%E6%96%99%E5%BA%AB%E9%81%87%E5%88%B0%E7%9A%84query%E3%80%81fatch%E3%80%81fetchall%E7%9A%84%E5%95%8F%E9%A1%8C-2/
