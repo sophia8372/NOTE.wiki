@@ -10,6 +10,9 @@ https://zh-tw.coursera.org/
 ### 台大資訊系統訓練班
 https://train.csie.ntu.edu.tw/train/courses.php
 
+### 彭彭的課程教學
+https://training.pada-x.com/
+
 ### Hahow
 https://hahow.in/
 
