@@ -44,8 +44,13 @@ $(document).ready(function(){
 ![image](https://user-images.githubusercontent.com/20924995/156337813-26a8f26c-17dc-4e10-b834-f4ecf843f535.png)
 
 
+### jQuery 文檔操作方法
+https://www.w3school.com.cn/jquery/jquery_ref_manipulation.asp
+
 * .wrap() 將HTML結構包裝在原元素的周圍
 ```js
 $( ".inner" ).wrap( "<div class='new'></div>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/158506155-e7269368-142e-4502-b687-6954016330f1.png)
+
+https://api.jquery.com/wrap/
