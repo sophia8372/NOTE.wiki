@@ -46,6 +46,7 @@ $(document).ready(function(){
 
 ### jQuery 文檔操作方法
 https://www.w3school.com.cn/jquery/jquery_ref_manipulation.asp
+https://api.jquery.com/
 
 * .wrap() 將HTML結構包裝在原元素的周圍
 ```js
@@ -54,3 +55,27 @@ $( ".inner" ).wrap( "<div class='new'></div>" );
 ![image](https://user-images.githubusercontent.com/20924995/158506155-e7269368-142e-4502-b687-6954016330f1.png)
 
 https://api.jquery.com/wrap/
+
+* .append() 在 元素 結尾，塞入指定内容。
+
+$(selector).append(content)
+> content	必需。规定要插入的内容（可包含 HTML 标签）。
+
+```js
+$( ".inner" ).append( "<p>Test</p>" );
+```
+![image](https://user-images.githubusercontent.com/20924995/162354729-aa074056-19ff-4be9-828f-2c12a437d49b.png)
+https://api.jquery.com/append/
+
+
+* .appendTo() 在 指定選擇器 結尾，塞入指定內容。
+
+$(content).appendTo(selector)
+> content	必需。规定要插入的内容（可包含 HTML 标签）。
+> selector	必需。规定把内容追加到哪个元素上。
+
+```js
+$( "<p>Test</p>" ).appendTo( ".inner" );
+```
+![image](https://user-images.githubusercontent.com/20924995/162354628-a13e6cb7-7205-440e-8091-908ab3f89a09.png)
+https://api.jquery.com/appendto/
