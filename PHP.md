@@ -164,3 +164,26 @@ catch(Exception $e)
 }
 ```
 http://jsnwork.kiiuo.com/archives/921/php-%E4%BD%BF%E7%94%A8pdo%E9%80%A3%E8%B3%87%E6%96%99%E5%BA%AB%E9%81%87%E5%88%B0%E7%9A%84query%E3%80%81fatch%E3%80%81fetchall%E7%9A%84%E5%95%8F%E9%A1%8C-2/
+
+### define - 定義一個命名常量,檢查給定的命名常量是否存在 / constant() - 返回一個常量的值
+define(string $constant_name, mixed $value, bool $case_insensitive = false): bool
+constant(string $name): mixed
+```php
+define("CONSTANT", "Hello world.");
+echo CONSTANT; // outputs "Hello world."
+echo Constant; // outputs "Constant" and issues a notice.
+
+// Works as of PHP 7
+define('ANIMALS', array(
+    'dog',
+    'cat',
+    'bird'
+));
+echo ANIMALS[1]; // outputs "cat"
+
+var_dump(defined('__LINE__'));  // bool(false)
+var_dump(define('__LINE__', 'test'));  // bool(true)
+var_dump(constant('__LINE__'));  // string(4) "test" 
+var_dump(__LINE__);  // int(5)
+```
+https://www.php.net/manual/en/function.define.php
