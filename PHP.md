@@ -1,3 +1,19 @@
+### current 返回數組中 陣列第一個
+```php
+$transport = array('foot', 'bike', 'car', 'plane');
+$mode = current($transport); // $mode = 'foot';
+```
+
+### Ctype Functions
+ctype_digit 檢查數字字符
+```php
+$numeric_string = '42';
+$integer        = 42;
+
+ctype_digit($numeric_string);  // true
+ctype_digit($integer);         // false (ASCII 42 is the * character)
+```
+
 ### How can i write to the console in php
 ```php
 echo "<script>console.log('Debug Objects: " . $output . "' );</script>"`
