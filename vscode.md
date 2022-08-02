@@ -1,3 +1,4 @@
+## 套件
 ### SSH FS 遠端編輯
 
 File > Preferences > Settings (或是Ctrl + , )
@@ -25,3 +26,18 @@ File > Preferences > Settings (或是Ctrl + , )
 ctrl + shift + o 列出function
 
 https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client
+
+## 快速鍵
+### 鍵盤快速鍵
+
+ctrl +k , ctrl + s调出所有的命令行
+
+### 命令選擇區
+
+Ctrl+Shift+P F1
+
+### 快速檔案開啟
+
+Ctrl+P Ctrl+E 
+
+https://summer10920.github.io/2020/10-23/article-vscode/
