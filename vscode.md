@@ -40,4 +40,4 @@ Ctrl+Shift+P F1
 
 Ctrl+P Ctrl+E 
 
-https://summer10920.github.io/2020/10-23/article-vscode/
+資料來源參考: https://summer10920.github.io/2020/10-23/article-vscode/
