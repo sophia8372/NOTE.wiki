@@ -18,3 +18,10 @@ File > Preferences > Settings (或是Ctrl + , )
 左側Icon 有新增 SSH FS，CONFIGURATIONS裡有剛新增的name，再按新增至資料夾的Icon
 
 資料來源參考: http://andy51002000.blogspot.com/2019/03/vs-code.html
+
+
+### PHP Intelephense
+
+ctrl + shift + o 列出function
+
+https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client
