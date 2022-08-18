@@ -1,5 +1,5 @@
 # 選擇器
-https://www.w3schools.com/jquery/jquery_ref_selectors.asp
+> https://www.w3schools.com/jquery/jquery_ref_selectors.asp
 
 ## :eq(index) 選擇具有特定索引號的元素
 ```js
@@ -11,7 +11,7 @@ $(document).ready(function(){
 ```
 ![image](https://user-images.githubusercontent.com/20924995/156336269-c05dc046-cc79-4a38-a9e9-0dcc9a2287bf.png)
 
-* :gt(no) 選擇索引號大於指定數字的元素
+## :gt(no) 選擇索引號大於指定數字的元素
 
 ```js
 <script>
@@ -22,7 +22,7 @@ $(document).ready(function(){
 ```
 ![image](https://user-images.githubusercontent.com/20924995/156336538-694a4986-c2af-42c2-8522-a0cc92cacff6.png)
 
-* :lt(no) 選擇索引號小於指定數字的元素
+## :lt(no) 選擇索引號小於指定數字的元素
 ```js
 <script>
 $(document).ready(function(){
@@ -33,7 +33,7 @@ $(document).ready(function(){
 ![image](https://user-images.githubusercontent.com/20924995/156337231-546b89ac-07b5-4afb-a639-6a9716710592.png)
 
 
-* :not(selector) 選擇除指定元素之外的所有元素
+## :not(selector) 選擇除指定元素之外的所有元素
 ```js
 <script>
 $(document).ready(function(){
@@ -44,21 +44,24 @@ $(document).ready(function(){
 ![image](https://user-images.githubusercontent.com/20924995/156337813-26a8f26c-17dc-4e10-b834-f4ecf843f535.png)
 
 
-### jQuery 文檔操作方法
-https://www.w3school.com.cn/jquery/jquery_ref_manipulation.asp
-https://api.jquery.com/
 
-* .wrap() 將HTML結構包裝在原元素的周圍
+***
+
+
+
+# jQuery 文檔操作方法
+> https://www.w3school.com.cn/jquery/jquery_ref_manipulation.asp
+> https://api.jquery.com/
+
+## .wrap() 將HTML結構包裝在原元素的周圍
 ```js
 $( ".inner" ).wrap( "<div class='new'></div>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/158506155-e7269368-142e-4502-b687-6954016330f1.png)
 
-https://api.jquery.com/wrap/
+> https://api.jquery.com/wrap/
 
-***
-
-* .append() 在 元素 結尾，塞入指定内容。
+## .append() 在 元素 結尾，塞入指定内容。
 > $(selector).append(content) <br>
 > content	必需。规定要插入的内容（可包含 HTML 标签）。
 ```js
@@ -66,9 +69,9 @@ $( ".inner" ).append( "<p>Test</p>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162354729-aa074056-19ff-4be9-828f-2c12a437d49b.png)
 
-https://api.jquery.com/append/
+> https://api.jquery.com/append/
 
-* .appendTo() 在 指定選擇器 結尾，塞入指定內容。
+## .appendTo() 在 指定選擇器 結尾，塞入指定內容。
 > $(content).appendTo(selector) <br>
 > content	必需。规定要插入的内容（可包含 HTML 标签）。 <br>
 > selector	必需。规定把内容追加到哪个元素上。
@@ -77,9 +80,9 @@ $( "<p>Test</p>" ).appendTo( ".inner" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162354628-a13e6cb7-7205-440e-8091-908ab3f89a09.png)
 
-https://api.jquery.com/appendto/
+> https://api.jquery.com/appendto/
 
-* .prepend() 在 元素 開頭，塞入指定内容。
+## .prepend() 在 元素 開頭，塞入指定内容。
 > $(selector).prepend(content) <br>
 > content	必需。规定要插入的内容（可包含 HTML 标签）。
 ```js
@@ -87,9 +90,9 @@ $( ".inner" ).prepend( "<p>Test</p>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162355217-f3760daf-24d1-420d-b49a-4d77ae03e23a.png)
 
-https://api.jquery.com/prepend/
+> https://api.jquery.com/prepend/
 
-* .prependTo() 在 指定選擇器 開頭，塞入指定內容。
+## .prependTo() 在 指定選擇器 開頭，塞入指定內容。
 > $(content).prependTo(selector) <br>
 > content	必需。规定要插入的内容（可包含 HTML 标签）。 <br>
 > selector	必需。规定在何处插入内容。
@@ -98,4 +101,4 @@ $( "<p>Test</p>" ).prependTo( ".inner" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162355381-193b6464-955a-4d6e-9379-6090188857fb.png)
 
-https://api.jquery.com/prependTo/
+> https://api.jquery.com/prependTo/
