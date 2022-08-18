@@ -1,4 +1,4 @@
-# JS工具
+# Javascript 工具
 ## animista JS動畫
 > https://animista.net/
 
