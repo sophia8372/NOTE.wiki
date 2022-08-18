@@ -1,6 +1,6 @@
 # CSS4偽類選擇器
 ## focus vs focus-visible
-> 當“:focus-visible”匹配時，用戶代理應該刪除“:focus”樣式 (Safari 不支援 “:focus-visible” )
+### 當“:focus-visible”匹配時，用戶代理應該刪除“:focus”樣式 (Safari 不支援 “:focus-visible” )
 ```css
 input:focus {
   outline: 1px solid red;
@@ -14,7 +14,7 @@ input:focus-visible {
 ```
 
 ## any-link vs a
-> “:any-link”作為選擇器將勝過“a”
+### “:any-link”作為選擇器將勝過“a”
 ```css
 :any-link {
   color: greenyellow;
@@ -23,9 +23,7 @@ input:focus-visible {
 ```
 
 
-
 ***
-
 
 
 # CSS工具
