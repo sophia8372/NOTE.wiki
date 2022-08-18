@@ -20,11 +20,11 @@ ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 
 ## apt vs apt-get
 ### apt-get
-> Advanced Package Tool，又名apt-get，是一款適用於Unix和Linux系統的應用程式管理器。
+* Advanced Package Tool，又名apt-get，是一款適用於Unix和Linux系統的應用程式管理器。
 
 ### apt
-> apt 開始流行，並以某種方式取代了 apt-get <br>
-> apt update 命令不僅更新儲存庫索引，還告知儲存庫中是否可用軟體以及有多少新版本可用。
+* apt 開始流行，並以某種方式取代了 apt-get <br>
+* apt update 命令不僅更新儲存庫索引，還告知儲存庫中是否可用軟體以及有多少新版本可用。
 
 
 
@@ -65,13 +65,13 @@ find ./*/ilightbox/src/js -name "ilightbox.js"
 ```
 
 ## 備份檔案
-> \\; 最後確保它會單獨處理每個文件，而不是一次傳遞所有文件。
+### \\; 最後確保它會單獨處理每個文件，而不是一次傳遞所有文件。
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \;
 ```
 
 ## 取代檔案
-> cp -f [oringinal file] [new file]
+### cp -f [oringinal file] [new file]
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp -f ./replace/ilightbox.js "{}" \;
 ```
@@ -82,9 +82,9 @@ find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \; -exec c
 ```
 
 ## 尋找字串在哪個檔案
-> -n 行數 <br>
-> -H 檔案名稱 <br>
-> ' 單引號使用規避''\\'
+### -n 行數 <br>
+### -H 檔案名稱 <br>
+### ' 單引號使用規避''\\'
 
 jQuery(".jackbox[data-group]").iLightBox({innerToolbar:true});
 ```shell
@@ -103,8 +103,8 @@ jQuery("a[rel='"+value+"']",tab).iLightBox({innerToolbar:true});
 find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery("a\[rel='\''"+value+"'\'']",tab).iLightBox({innerToolbar:true});' {} \;
 ```
 
-> zoe 多行匹配 <br>
-> .* 換行
+### zoe 多行匹配 <br>
+### .* 換行
 
             $.iLightBox(data, {
                 innerToolbar: true,
@@ -130,12 +130,12 @@ find ./*/ui/ -name "*.php" -exec grep -nH -zoe '$.iLightBox(data, {.*innerToolba
     find . -name "*.txt" print0 |xargs -0 rm {}
 ```
 
--exec
+### -exec
 ```shell
 find ./*/ui/ -name "cart-js.php" -exec sed -i 's/jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});/if($(window).width() > 980){\n        jQuery(".jackbox[data-group]").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n    }else{\n        jQuery(".jackbox[data-group]").iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n    }/g' {} +
 ```
 
--xargs
+### -xargs
 ```shell
 find ./*/ui/ -name "cart-js.php" | xargs sed -i 's/jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});/if($(window).width() > 980){\n        jQuery(".jackbox[data-group]").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n    }else{\n        jQuery(".jackbox[data-group]").iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n    }/g'
 ```
