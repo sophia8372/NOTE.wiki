@@ -50,18 +50,18 @@ $(document).ready(function(){
 
 
 # jQuery 文檔操作方法
-> https://www.w3school.com.cn/jquery/jquery_ref_manipulation.asp
+> https://www.w3school.com.cn/jquery/jquery_ref_manipulation.asp <br>
 > https://api.jquery.com/
 
 ## .wrap() 將HTML結構包裝在原元素的周圍
+> https://api.jquery.com/wrap/ <br>
 ```js
 $( ".inner" ).wrap( "<div class='new'></div>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/158506155-e7269368-142e-4502-b687-6954016330f1.png)
 
-> https://api.jquery.com/wrap/
-
 ## .append() 在 元素 結尾，塞入指定内容。
+> https://api.jquery.com/append/ <br>
 > $(selector).append(content) <br>
 > content	必需。规定要插入的内容（可包含 HTML 标签）。
 ```js
@@ -69,9 +69,8 @@ $( ".inner" ).append( "<p>Test</p>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162354729-aa074056-19ff-4be9-828f-2c12a437d49b.png)
 
-> https://api.jquery.com/append/
-
 ## .appendTo() 在 指定選擇器 結尾，塞入指定內容。
+> https://api.jquery.com/appendto/ <br>
 > $(content).appendTo(selector) <br>
 > content	必需。规定要插入的内容（可包含 HTML 标签）。 <br>
 > selector	必需。规定把内容追加到哪个元素上。
@@ -80,9 +79,8 @@ $( "<p>Test</p>" ).appendTo( ".inner" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162354628-a13e6cb7-7205-440e-8091-908ab3f89a09.png)
 
-> https://api.jquery.com/appendto/
-
 ## .prepend() 在 元素 開頭，塞入指定内容。
+> https://api.jquery.com/prepend/ <br>
 > $(selector).prepend(content) <br>
 > content	必需。规定要插入的内容（可包含 HTML 标签）。
 ```js
@@ -90,9 +88,8 @@ $( ".inner" ).prepend( "<p>Test</p>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162355217-f3760daf-24d1-420d-b49a-4d77ae03e23a.png)
 
-> https://api.jquery.com/prepend/
-
 ## .prependTo() 在 指定選擇器 開頭，塞入指定內容。
+> https://api.jquery.com/prependTo/ <br>
 > $(content).prependTo(selector) <br>
 > content	必需。规定要插入的内容（可包含 HTML 标签）。 <br>
 > selector	必需。规定在何处插入内容。
@@ -100,5 +97,3 @@ $( ".inner" ).prepend( "<p>Test</p>" );
 $( "<p>Test</p>" ).prependTo( ".inner" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162355381-193b6464-955a-4d6e-9379-6090188857fb.png)
-
-> https://api.jquery.com/prependTo/
