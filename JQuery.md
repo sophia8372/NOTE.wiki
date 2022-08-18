@@ -43,9 +43,7 @@ $(document).ready(function(){
 ![image](https://user-images.githubusercontent.com/20924995/156337813-26a8f26c-17dc-4e10-b834-f4ecf843f535.png)
 
 
-
 ***
-
 
 
 # jQuery 文檔操作方法
