@@ -1,25 +1,11 @@
-### current 返回數組中 陣列第一個
+# Array Functions
+## current 返回陣列第一個
 ```php
 $transport = array('foot', 'bike', 'car', 'plane');
 $mode = current($transport); // $mode = 'foot';
 ```
 
-### Ctype Functions
-ctype_digit 檢查數字字符
-```php
-$numeric_string = '42';
-$integer        = 42;
-
-ctype_digit($numeric_string);  // true
-ctype_digit($integer);         // false (ASCII 42 is the * character)
-```
-
-### How can i write to the console in php
-```php
-echo "<script>console.log('Debug Objects: " . $output . "' );</script>"`
-```
-
-### array_column 返回輸入數組中單列的值 (取得陣列指定key)
+## array_column 返回輸入數組中單列的值 (取得陣列指定key)
 ```php
 $records = array(
     array(
@@ -57,9 +43,9 @@ Array
     [3] => Peter
 )
 ```
-https://www.php.net/manual/en/function.array-column.php
+> https://www.php.net/manual/en/function.array-column.php
 
-### array_diff 計算數組的差異 (陣列比較不相等value vs array_intersect)
+## array_diff 計算數組的差異 (陣列比較不相等value vs array_intersect)
 ```php
 $array1 = array("a" => "green", "red", "blue", "red");
 $array2 = array("b" => "green", "yellow", "red");
@@ -75,7 +61,7 @@ Array
 )
 ```
 
-### array_intersect 計算數組的交集 (陣列比較相等value vs array_diff)
+## array_intersect 計算數組的交集 (陣列比較相等value vs array_diff)
 ```php
 $array1 = array("a" => "green", "red", "blue");
 $array2 = array("b" => "green", "yellow", "red");
@@ -89,27 +75,9 @@ Array
     [0] => red
 )
 ```
-https://www.php.net/manual/en/function.array-intersect.php
+> https://www.php.net/manual/en/function.array-intersect.php
 
-### preg_filter 執行正則表達式搜索和替換 (陣列統一加上文字)
-```php
-$myarray = array("test", "test2", "test3");    
-$prefixed_array = preg_filter('/^/', 'prefix_', $myarray);
-```
-Output will be:
-```php
-Array
-( 
-    [0] => prefix_test
-    [1] => prefix_test2
-    [2] => prefix_test3
-) 
-```
-https://stackoverflow.com/questions/4535846/php-adding-prefix-strings-to-array-values
-
-https://www.php.net/manual/en/function.preg-filter.php
-
-### array_walk 提供的函數應用於數組的每個成員 (陣列統一加上文字)
+## array_walk 提供的函數應用於數組的每個成員 (陣列統一加上文字)
 ```php
 $fruits = array("d" => "lemon", "a" => "orange", "b" => "banana", "c" => "apple");
 
@@ -144,9 +112,54 @@ a. fruit: orange
 b. fruit: banana
 c. fruit: apple
 ```
-https://www.php.net/manual/en/function.array-walk.php
+> https://www.php.net/manual/en/function.array-walk.php
 
-### 使用PDO連資料庫遇到的query()、fatch()、fetchAll
+
+
+# Ctype Functions
+## ctype_digit 檢查數字字符
+```php
+$numeric_string = '42';
+$integer        = 42;
+
+ctype_digit($numeric_string);  // true
+ctype_digit($integer);         // false (ASCII 42 is the * character)
+```
+
+
+
+# How can i write to the console in php
+```php
+echo "<script>console.log('Debug Objects: " . $output . "' );</script>"
+```
+
+
+
+# PCRE Functions
+> https://www.php.net/manual/en/function.preg-filter.php
+
+## preg_filter 執行正則表達式搜索和替換 (陣列統一加上文字)
+```php
+$myarray = array("test", "test2", "test3");    
+$prefixed_array = preg_filter('/^/', 'prefix_', $myarray);
+```
+Output will be:
+```php
+Array
+( 
+    [0] => prefix_test
+    [1] => prefix_test2
+    [2] => prefix_test3
+) 
+```
+> https://stackoverflow.com/questions/4535846/php-adding-prefix-strings-to-array-values
+
+
+
+# PDO — The PDO class
+> https://www.php.net/manual/en/book.pdo.php
+
+## 使用PDO連資料庫遇到的query()、fatch()、fetchAll
 每使用一次 fetchAll() 或 fetch() 之前，一定要先 query() 。
 ```php
 try
@@ -179,11 +192,16 @@ catch(Exception $e)
     echo $e->getMessage();
 }
 ```
-http://jsnwork.kiiuo.com/archives/921/php-%E4%BD%BF%E7%94%A8pdo%E9%80%A3%E8%B3%87%E6%96%99%E5%BA%AB%E9%81%87%E5%88%B0%E7%9A%84query%E3%80%81fatch%E3%80%81fetchall%E7%9A%84%E5%95%8F%E9%A1%8C-2/
+> http://jsnwork.kiiuo.com/archives/921/php-%E4%BD%BF%E7%94%A8pdo%E9%80%A3%E8%B3%87%E6%96%99%E5%BA%AB%E9%81%87%E5%88%B0%E7%9A%84query%E3%80%81fatch%E3%80%81fetchall%E7%9A%84%E5%95%8F%E9%A1%8C-2/
 
-### define - 定義一個命名常量,檢查給定的命名常量是否存在 / constant() - 返回一個常量的值
-define(string $constant_name, mixed $value, bool $case_insensitive = false): bool
-constant(string $name): mixed
+
+
+# Misc. Functions
+## define vs constant()
+### define - 定義一個命名常量,檢查給定的命名常量是否存在
+* define(string $constant_name, mixed $value, bool $case_insensitive = false): bool
+### constant() - 返回一個常量的值
+* constant(string $name): mixed
 ```php
 define("CONSTANT", "Hello world.");
 echo CONSTANT; // outputs "Hello world."
@@ -202,4 +220,4 @@ var_dump(define('__LINE__', 'test'));  // bool(true)
 var_dump(constant('__LINE__'));  // string(4) "test" 
 var_dump(__LINE__);  // int(5)
 ```
-https://www.php.net/manual/en/function.define.php
+> https://www.php.net/manual/en/function.define.php
