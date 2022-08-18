@@ -13,5 +13,8 @@
 # Link Checker
 > https://chrome.google.com/webstore/detail/link-checker/olcpkmmoifipcklgnphbhdhbpfniijmb?hl=en-GB
 
+# WhatRuns 查看網站的主題、插件和服務器信息
+> https://www.whatruns.com/
+
 # 38 Chrome Extensions for Web Developers and Designers
 > https://javascript.plainenglish.io/21-chrome-extension-for-web-developer-and-designer-4f791ef6bde2
