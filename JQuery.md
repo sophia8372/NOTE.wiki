@@ -1,7 +1,7 @@
-### 選擇器
+# 選擇器
 https://www.w3schools.com/jquery/jquery_ref_selectors.asp
 
-* :eq(index) 選擇具有特定索引號的元素
+## :eq(index) 選擇具有特定索引號的元素
 ```js
 <script>
 $(document).ready(function(){
