@@ -1,34 +1,39 @@
-### 查看版本號
+# Command
+## 查看版本號
 ```shell
-#Ubuntu 版本
+# Ubuntu 版本
 lsb_release -a
 
-#Linux 内核版本
+# Linux 内核版本
 cat /proc/version
 ```
 
-### 尋找檔案
+## 尋找檔案
 ```shell
 find /APP/readyscript/pc2-template/ -name "*.php"
 ```
 
-### 取得IP
+## 取得IP
 ```shell
 ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 ```
 
-### apt 與 apt-get 差異
-* apt-get
+## apt vs apt-get
+### apt-get
+> Advanced Package Tool，又名apt-get，是一款適用於Unix和Linux系統的應用程式管理器。
 
-`Advanced Package Tool，又名apt-get，是一款適用於Unix和Linux系統的應用程式管理器。`
+### apt
+> apt 開始流行，並以某種方式取代了 apt-get <br>
+> apt update 命令不僅更新儲存庫索引，還告知儲存庫中是否可用軟體以及有多少新版本可用。
 
-* apt
 
-`apt 開始流行，並以某種方式取代了 apt-get `
 
-`apt update 命令不僅更新儲存庫索引，還告知儲存庫中是否可用軟體以及有多少新版本可用。`
+***
 
-* 命令對比
+
+
+# Command對比
+> https://iter01.com/585983.html
 ```
 apt-get	              apt	        功能
 apt-get	              apt	        安裝軟體包
@@ -41,39 +46,45 @@ apt-get dist-upgrade  apt full-upgrade	在升級軟體包時自動處理依賴�
 apt-cache search      apt search	搜尋應用程式
 apt-cache show	      apt show  	顯示裝細節
 ```
-資料來源: https://iter01.com/585983.html
 
-### iLightbox
-* 切換路徑
+
+
+***
+
+
+
+# iLightbox修正紀錄
+## 切換路徑
 ```shell
 cd /mnt/d/SOPHIA/work/'20211206 rtm-200~202'
 ```
-* 尋找檔案
+
+## 尋找檔案
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js"
 ```
-* 備份檔案
+
+## 備份檔案
 > \\; 最後確保它會單獨處理每個文件，而不是一次傳遞所有文件。
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \;
 ```
-* 取代檔案
+
+## 取代檔案
 > cp -f [oringinal file] [new file]
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp -f ./replace/ilightbox.js "{}" \;
 ```
-* 備份&取代檔案
+
+## 備份&取代檔案
 ```shell
 find ./*/ilightbox/src/js -name "ilightbox.js" -exec cp "{}" "{}.bak" \; -exec cp -f ./replace/ilightbox.js "{}" \;
 ```
-* 尋找字串在哪個檔案
 
--n 行數
-
--H 檔案名稱
-
-' 單引號使用規避''\\'
-
+## 尋找字串在哪個檔案
+> -n 行數 <br>
+> -H 檔案名稱 <br>
+> ' 單引號使用規避''\\'
 
 jQuery(".jackbox[data-group]").iLightBox({innerToolbar:true});
 ```shell
@@ -91,9 +102,9 @@ jQuery("a[rel='"+value+"']",tab).iLightBox({innerToolbar:true});
 ```shell
 find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery("a\[rel='\''"+value+"'\'']",tab).iLightBox({innerToolbar:true});' {} \;
 ```
--zoe 多行匹配
 
-.* 換行
+> zoe 多行匹配 <br>
+> .* 換行
 
             $.iLightBox(data, {
                 innerToolbar: true,
@@ -106,7 +117,8 @@ find ./*/ui/ -name "*.php" -exec grep -nH 'jQuery("a\[rel='\''"+value+"'\'']",ta
 find ./*/ui/ -name "*.php" -exec grep -nH -zoe '$.iLightBox(data, {.*innerToolbar: true,.*overlay: {.*opacity: 0.85.*}.*});.*e.preventDefault();' {} \;
 ```
 
-* 大量取代
+## 大量取代
+> https://blog.csdn.net/hittata/article/details/8021006?spm=1001.2101.3001.6650.4&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-4.no_search_link&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-4.no_search_link
 ```shell
 -exec
     1.参数是一個一個傳遞的，傳遞一個參數執行一次rm
@@ -117,7 +129,6 @@ find ./*/ui/ -name "*.php" -exec grep -nH -zoe '$.iLightBox(data, {.*innerToolba
     2.處理特殊文件名需要採用如下方式：
     find . -name "*.txt" print0 |xargs -0 rm {}
 ```
-資料來源: https://blog.csdn.net/hittata/article/details/8021006?spm=1001.2101.3001.6650.4&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-4.no_search_link&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-4.no_search_link
 
 -exec
 ```shell
@@ -129,7 +140,7 @@ find ./*/ui/ -name "cart-js.php" -exec sed -i 's/jQuery(".jackbox\[data-group\]"
 find ./*/ui/ -name "cart-js.php" | xargs sed -i 's/jQuery(".jackbox\[data-group\]").iLightBox({innerToolbar:true});/if($(window).width() > 980){\n        jQuery(".jackbox[data-group]").iLightBox({innerToolbar: true, controls: { fullscreen: true }, fullViewPort: 'fill'});\n    }else{\n        jQuery(".jackbox[data-group]").iLightBox({controls: { fullscreen: false }, fullViewPort: 'fill'});\n    }/g'
 ```
 
-* 大量備份&取代
+## 大量備份&取代
 ```shell
 find ./*/ui/ -name "cart-js.php" -exec cp "{}" "{}.bak" \;
 ```
