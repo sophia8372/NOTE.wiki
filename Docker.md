@@ -1,11 +1,9 @@
-### docker無法執行
+* ### docker無法執行
 docker: error during connect: This error may indicate that the docker daemon is not running.: Post "http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.24/containers/create": open //./pipe/docker_engine: The system cannot find the file specified.
 See 'docker run --help'.
 
 Windows PowerShell
 
-`cd "C:\Program Files\Docker\Docker"`
+`cd "C:\Program Files\{Docker}\{Docker}" //Docker依照路徑`
 
 `./DockerCli.exe -SwitchDaemon`
-
-
