@@ -115,6 +115,8 @@ c. fruit: apple
 > https://www.php.net/manual/en/function.array-walk.php
 
 
+***
+
 
 # Misc. Functions
 ## define vs constant()
@@ -143,6 +145,8 @@ var_dump(__LINE__);  // int(5)
 > https://www.php.net/manual/en/function.define.php
 
 
+***
+
 
 # Ctype Functions
 ## ctype_digit 檢查數字字符
@@ -154,6 +158,8 @@ ctype_digit($numeric_string);  // true
 ctype_digit($integer);         // false (ASCII 42 is the * character)
 ```
 
+
+***
 
 
 # PCRE Functions
@@ -175,6 +181,8 @@ Array
 ```
 > https://stackoverflow.com/questions/4535846/php-adding-prefix-strings-to-array-values
 
+
+***
 
 
 # PDO — The PDO class
@@ -215,6 +223,8 @@ catch(Exception $e)
 ```
 > http://jsnwork.kiiuo.com/archives/921/php-%E4%BD%BF%E7%94%A8pdo%E9%80%A3%E8%B3%87%E6%96%99%E5%BA%AB%E9%81%87%E5%88%B0%E7%9A%84query%E3%80%81fatch%E3%80%81fetchall%E7%9A%84%E5%95%8F%E9%A1%8C-2/
 
+
+***
 
 
 # How can i write to the console in php
