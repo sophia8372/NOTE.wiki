@@ -27,13 +27,10 @@ ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
 * apt update 命令不僅更新儲存庫索引，還告知儲存庫中是否可用軟體以及有多少新版本可用。
 
 
-
 ***
 
 
-
 # Command對比
-> https://iter01.com/585983.html
 ```
 apt-get	              apt	        功能
 apt-get	              apt	        安裝軟體包
@@ -46,11 +43,10 @@ apt-get dist-upgrade  apt full-upgrade	在升級軟體包時自動處理依賴�
 apt-cache search      apt search	搜尋應用程式
 apt-cache show	      apt show  	顯示裝細節
 ```
-
+> https://iter01.com/585983.html
 
 
 ***
-
 
 
 # iLightbox修正紀錄
