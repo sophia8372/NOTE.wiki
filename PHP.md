@@ -116,6 +116,34 @@ c. fruit: apple
 
 
 
+# Misc. Functions
+## define vs constant()
+### define - 定義一個命名常量,檢查給定的命名常量是否存在
+* define(string $constant_name, mixed $value, bool $case_insensitive = false): bool
+### constant() - 返回一個常量的值
+* constant(string $name): mixed
+```php
+define("CONSTANT", "Hello world.");
+echo CONSTANT; // outputs "Hello world."
+echo Constant; // outputs "Constant" and issues a notice.
+
+// Works as of PHP 7
+define('ANIMALS', array(
+    'dog',
+    'cat',
+    'bird'
+));
+echo ANIMALS[1]; // outputs "cat"
+
+var_dump(defined('__LINE__'));  // bool(false)
+var_dump(define('__LINE__', 'test'));  // bool(true)
+var_dump(constant('__LINE__'));  // string(4) "test" 
+var_dump(__LINE__);  // int(5)
+```
+> https://www.php.net/manual/en/function.define.php
+
+
+
 # Ctype Functions
 ## ctype_digit 檢查數字字符
 ```php
@@ -124,13 +152,6 @@ $integer        = 42;
 
 ctype_digit($numeric_string);  // true
 ctype_digit($integer);         // false (ASCII 42 is the * character)
-```
-
-
-
-# How can i write to the console in php
-```php
-echo "<script>console.log('Debug Objects: " . $output . "' );</script>"
 ```
 
 
@@ -196,28 +217,8 @@ catch(Exception $e)
 
 
 
-# Misc. Functions
-## define vs constant()
-### define - 定義一個命名常量,檢查給定的命名常量是否存在
-* define(string $constant_name, mixed $value, bool $case_insensitive = false): bool
-### constant() - 返回一個常量的值
-* constant(string $name): mixed
+# How can i write to the console in php
 ```php
-define("CONSTANT", "Hello world.");
-echo CONSTANT; // outputs "Hello world."
-echo Constant; // outputs "Constant" and issues a notice.
-
-// Works as of PHP 7
-define('ANIMALS', array(
-    'dog',
-    'cat',
-    'bird'
-));
-echo ANIMALS[1]; // outputs "cat"
-
-var_dump(defined('__LINE__'));  // bool(false)
-var_dump(define('__LINE__', 'test'));  // bool(true)
-var_dump(constant('__LINE__'));  // string(4) "test" 
-var_dump(__LINE__);  // int(5)
+echo "<script>console.log('Debug Objects: " . $output . "' );</script>"
 ```
-> https://www.php.net/manual/en/function.define.php
+
