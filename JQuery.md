@@ -60,39 +60,39 @@ $( ".inner" ).wrap( "<div class='new'></div>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/158506155-e7269368-142e-4502-b687-6954016330f1.png)
 
-## .append() 在 元素 結尾，塞入指定内容。
+## .append() 在"元素"結尾，塞入指定内容。
 > https://api.jquery.com/append/ <br>
 > $(selector).append(content) <br>
-> content	必需。规定要插入的内容（可包含 HTML 标签）。
+> content	必需。規定要插入的内容（可包含HTML標籤）。
 ```js
 $( ".inner" ).append( "<p>Test</p>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162354729-aa074056-19ff-4be9-828f-2c12a437d49b.png)
 
-## .appendTo() 在 指定選擇器 結尾，塞入指定內容。
+## .appendTo() 在"指定選擇器"結尾，塞入指定內容。
 > https://api.jquery.com/appendto/ <br>
 > $(content).appendTo(selector) <br>
-> content	必需。规定要插入的内容（可包含 HTML 标签）。 <br>
-> selector	必需。规定把内容追加到哪个元素上。
+> content	必需。規定要插入的内容（可包含HTML標籤）。 <br>
+> selector	必需。規定把内容追加到哪個元素上。
 ```js
 $( "<p>Test</p>" ).appendTo( ".inner" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162354628-a13e6cb7-7205-440e-8091-908ab3f89a09.png)
 
-## .prepend() 在 元素 開頭，塞入指定内容。
+## .prepend() 在"元素"開頭，塞入指定内容。
 > https://api.jquery.com/prepend/ <br>
 > $(selector).prepend(content) <br>
-> content	必需。规定要插入的内容（可包含 HTML 标签）。
+> content	必需。規定要插入的内容（可包含HTML標籤）。
 ```js
 $( ".inner" ).prepend( "<p>Test</p>" );
 ```
 ![image](https://user-images.githubusercontent.com/20924995/162355217-f3760daf-24d1-420d-b49a-4d77ae03e23a.png)
 
-## .prependTo() 在 指定選擇器 開頭，塞入指定內容。
+## .prependTo() 在"指定選擇器"開頭，塞入指定內容。
 > https://api.jquery.com/prependTo/ <br>
 > $(content).prependTo(selector) <br>
-> content	必需。规定要插入的内容（可包含 HTML 标签）。 <br>
-> selector	必需。规定在何处插入内容。
+> content	必需。規定要插入的内容（可包含HTML標籤）。 <br>
+> selector	必需。規定在何處插入内容。
 ```js
 $( "<p>Test</p>" ).prependTo( ".inner" );
 ```
