@@ -11,6 +11,10 @@ git config --global user.name "{username}"
 git config --global user.email "{email}"
 ```
 
+
+***
+
+
 # 下載&上傳
 ## 下載遠端儲存庫至本地端
 ```cmd
@@ -37,6 +41,10 @@ git push origin {master/分支}
 ```cmd
 git push -f origin {master/分支} //強制上傳主支/分支
 ```
+
+
+***
+
 
 # 切換&合併
 ## 切換分支
