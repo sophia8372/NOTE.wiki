@@ -1,8 +1,8 @@
 # 套件
 ## SSH FS 遠端編輯
-1. File > Preferences > Settings (或是Ctrl + , ) <br>
-2. 搜尋 sshfs.configs <br>
-3. 選擇 Edit in settings.json 
+### 1. File > Preferences > Settings (或是Ctrl + , ) <br>
+### 2. 搜尋 sshfs.configs <br>
+### 3. 選擇 Edit in settings.json 
 ```json
         {
             "host": "",
@@ -13,7 +13,7 @@
             "root": ""
         }
 ```
-4. 左側Icon 有新增 SSH FS，CONFIGURATIONS裡有剛新增的name，再按新增至資料夾的Icon
+### 4. 左側Icon 有新增 SSH FS，CONFIGURATIONS裡有剛新增的name，再按新增至資料夾的Icon
 > http://andy51002000.blogspot.com/2019/03/vs-code.html
 
 ## PHP Intelephense
