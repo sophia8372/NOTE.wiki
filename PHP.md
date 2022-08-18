@@ -189,7 +189,7 @@ Array
 > https://www.php.net/manual/en/book.pdo.php
 
 ## 使用PDO連資料庫遇到的query()、fatch()、fetchAll
-每使用一次 fetchAll() 或 fetch() 之前，一定要先 query() 。
+### 每使用一次 fetchAll() 或 fetch() 之前，一定要先 query() 。
 ```php
 try
 {
