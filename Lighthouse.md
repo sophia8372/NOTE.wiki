@@ -1,14 +1,13 @@
-### lighthouse-ci
-https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/getting-started.md#overview
+# lighthouse-ci
+> https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/getting-started.md#overview
 
-* 安裝
+## 安裝
 npm install -g @lhci/cli
 
-* 新增 .github/workflows/ci.yml
+## 新增 .github/workflows/ci.yml
+> https://github.com/apps/lighthouse-ci
 
-https://github.com/apps/lighthouse-ci
-
-* 新增 lighthouserc.js
+## 新增 lighthouserc.js
 ```js
 module.exports = {
   ci: {
@@ -31,16 +30,16 @@ module.exports = {
 };
 ```
 
-* 啟動 lhci autorun
+## 啟動 lhci autorun
 
-* healthcheck
-https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#healthcheck
+## healthcheck
+> https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#healthcheck
 
-* autorun
-https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#autorun
+## autorun
+> https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#autorun
 
-* collect
-https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#collect
+## collect
+> https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#collect
 ```shell
   --url                      A URL to run Lighthouse on. Use this flag multiple times to evaluate
                              multiple URLs.
@@ -54,8 +53,8 @@ https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#co
   --numberOfRuns, -n         The number of times to run Lighthouse.            [number] [default: 3]
 ```
 
-* Examples
-https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#examples
+## Examples
+> https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#examples
 ```shell
 # Basic usage
 lhci collect --numberOfRuns=5 --url=https://example.com
@@ -71,8 +70,8 @@ lhci collect --url=https://example-1.com --url=https://example-2.com
 lhci collect --start-server-command="yarn serve" --url=http://localhost:8080/ --puppeteer-script=./path/to/login-with-puppeteer.js
 ```
 
-* LHCI Server
-https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/server.md
+## LHCI Server
+> https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/server.md
 
-* 教學文章
-https://ithelp.ithome.com.tw/articles/10266656
+## 教學文章
+> https://ithelp.ithome.com.tw/articles/10266656
