@@ -22,6 +22,29 @@ input:focus-visible {
 }
 ```
 
+## accent-color 用戶界面控件設置
+### input checkbox.radio.range顏色
+```css
+accent-color: #74992e;
+```
+> https://developer.mozilla.org/en-US/docs/Web/CSS/accent-color
+
+## 特定瀏覽器支援
+```css
+@supports (display: grid) {
+  div {
+    display: grid;
+  }
+}
+
+@supports not (display: grid) {
+  div {
+    float: right;
+  }
+}
+```
+> https://developer.mozilla.org/en-US/docs/Web/CSS/@supports
+
 
 ***
 
