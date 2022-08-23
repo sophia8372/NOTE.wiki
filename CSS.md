@@ -29,7 +29,7 @@ accent-color: #74992e;
 ```
 > https://developer.mozilla.org/en-US/docs/Web/CSS/accent-color
 
-## 特定瀏覽器支援
+## @supports 特定瀏覽器支援
 ```css
 @supports (display: grid) {
   div {
