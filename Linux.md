@@ -13,6 +13,24 @@ cat /proc/version
 find /APP/readyscript/pc2-template/ -name "*.php"
 ```
 
+## 創建資料夾
+```shell
+mkdir [directories]
+
+mkdir folder1 folder2 folder3
+ls
+folder1 folder2 folder3
+```
+
+## 編輯檔案
+```shell
+touch filename
+```
+
+CTRL+D save&exit
+
+:wq exit 離開編輯
+
 ## 取得IP
 ```shell
 ifconfig ppp0 | awk '/inet addr/{print substr($2,6)}'
