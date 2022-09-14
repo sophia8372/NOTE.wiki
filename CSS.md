@@ -54,3 +54,24 @@ accent-color: #74992e;
 > https://www.grabient.com/
 
 ![image](https://user-images.githubusercontent.com/20924995/185278251-92dc948c-76a4-4e65-ba96-fff2377a917f.png)
+
+# @media
+## prefers-color-scheme
+CSS 媒體特性用於檢測用戶是否有將系統的主題色設置為亮色或者暗色。
+```css
+/* default, light mode styling */
+.element {
+  background-color: #fff;
+  color: #000;
+}
+
+/* if user switches the system settings to dark mode */
+/* this media query will be applied */
+@media (prefers-color-scheme: dark) {
+  .element {
+    background-color: #000;
+    color: #fff;
+  }
+}
+```
+> https://hackmd.io/@ouob/SJG_MCcat
