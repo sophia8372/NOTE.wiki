@@ -232,3 +232,15 @@ catch(Exception $e)
 echo "<script>console.log('Debug Objects: " . $output . "' );</script>"
 ```
 
+
+***
+
+# 引入其它檔案
+## include
+使用 include 載入檔案時，如果發生找不到檔案的情況，會觸發 Warning 錯誤
+## require
+PHP 會在 require 引入後重新編譯，而將被引入檔的內容也會引入至要求引入的檔案。
+## include_once 與 require_once
+如果在後面加上 _once 字符，則會在引入前先檢查是否有在其它地方載入了同樣的檔案，如果有就不會再次載入。
+## 動態內容適合使用 include、靜態內容則適合使用 require
+> https://guiblogs.com/php-include-require/
