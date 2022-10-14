@@ -63,3 +63,5 @@ Jupyter Lab > File > Shut Down
 [I 16:33:05.169 NotebookApp] The port 8888 is already in use, trying another port.
 [I 16:33:05.169 NotebookApp] The port 8889 is already in use, trying another port.
 ```
+
+指令集.sh
