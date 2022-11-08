@@ -65,3 +65,13 @@ Jupyter Lab > File > Shut Down
 ```
 
 指令集.sh
+
+```
+# 查看進程
+ps aux
+```
+
+```
+# 刪除進程
+kill -p {pid}
+```
