@@ -321,3 +321,27 @@ if($(window).width() > 980){
 }
 e.preventDefault();';
 ```
+
+## 出現Err:1 http://security.ubuntu.com/ubuntu focal-updates/universe amd64 libpython2.7-minimal amd64 2.7.18-1~20.04.1  404  Not Found
+```sql
+sudo apt-get update
+```
+
+## 使用pip來管理Python的庫和依賴
+```sql
+sudo apt install python3-pip
+```
+
+## 新增檔案
+```sql
+vim /home/sophia/.config/chatblade/translate_en_fr.yaml
+```
+點擊i 編輯貼上，再按Esc，打:wq 存檔
+
+##
+```bash
+#查看當下子目錄
+ls
+#查看隱藏文件 (當前目錄中包含以 "." 開頭的隱藏文件或子目錄，則 "ls" 命令默認不會顯示它們)
+ls -la
+```
