@@ -16,3 +16,6 @@ streamlit hello
 cd xxx
 streamlit run xxx.py
 ```
+
+Note.
+* cheat-sheet [https://cheat-sheet.streamlit.app/](https://cheat-sheet.streamlit.app/)
